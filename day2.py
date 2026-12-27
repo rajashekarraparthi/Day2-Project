@@ -1,0 +1,9 @@
+name="Rajashekar"
+age=33
+print("Hello",name)
+print("Year",age)
+a=10
+b=20
+print("Total",a+b)
+print("Minus",a-b)
+print("Multiply",a*b)
